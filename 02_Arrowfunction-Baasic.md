@@ -1,4 +1,4 @@
-```
+```js
 // 従来の関数
 function name1() {
   console.log("none");
